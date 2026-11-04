@@ -7,7 +7,7 @@ Interested in **Large Language Models**, **Reinforcement Learning**, and **AI Ag
 Currently working on:
 
 - Reinforcement learning for llm training and evaluation.
-- Explanability and analysis for LLM and neuro-networks.
+- Explanability and analysis for LLM and neural-networks.
 - Tool use, func calling, execution environments, and evaluation for LLM agents.
 
 Contact me by whning[at]zju.edu.cn and see my repositories for research code, oss contributions, course notebooks and personal projects.👍
