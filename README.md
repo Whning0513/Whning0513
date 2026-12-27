@@ -34,9 +34,8 @@
         <li><a href="https://github.com/Whning0513/deepseek-protocol-doctor"><b>deepseek-protocol-doctor</b></a> — Offline checker for tool loops, <code>reasoning_content</code>, strict schemas, and SSE logs.</li>
         <li><a href="https://github.com/Whning0513/awesome-deepseek-skills"><b>awesome-deepseek-skills</b></a> — Pinned, statically verified Agent Skills catalog for DeepSeek &amp; DSH.</li>
         <li><a href="https://github.com/Whning0513/tmux-pocket"><b>tmux-pocket</b></a> — E2E-encrypted remote <code>tmux</code> monitor: zero-dep daemon, relay/PWA, and Android client.</li>
-        <li><a href="https://github.com/Whning0513/operation1m"><b>operation1m</b></a> — Zero-build WebGL underground CQB FPS &amp; Web Audio sound lab.</li>
       </ul>
-      <p><samp>also: <a href="https://github.com/Whning0513/ai4math-lean-lab">ai4math-lean-lab</a> · <a href="https://github.com/Whning0513/Satellite">Satellite</a> · <a href="https://github.com/Whning0513/Bathhub">Bathhub</a> · <a href="https://whning0513.github.io/fps-pg/">fps-pg</a> · <a href="https://github.com/Whning0513/MyPracticalTools">MyPracticalTools</a></samp></p>
+      <p><samp>also: <a href="https://github.com/Whning0513/MyPracticalTools">MyPracticalTools</a> · <a href="https://github.com/Whning0513/operation1m">operation1m</a></samp></p>
     </td>
   </tr>
 </table>
