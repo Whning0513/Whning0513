@@ -1,5 +1,3 @@
-<h3 align="center">whning.</h3>
-
 <p align="center">
   <samp>
     <a href="https://whning0513.github.io">site</a> &nbsp;·&nbsp;
