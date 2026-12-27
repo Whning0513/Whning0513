@@ -33,7 +33,7 @@
         <li><a href="https://github.com/Whning0513/awesome-deepseek-skills"><b>awesome-deepseek-skills</b></a> — Pinned, statically verified Agent Skills catalog for DeepSeek &amp; DSH.</li>
         <li><a href="https://github.com/Whning0513/tmux-pocket"><b>tmux-pocket</b></a> — E2E-encrypted remote <code>tmux</code> monitor: zero-dep daemon, relay/PWA, and Android client.</li>
       </ul>
-      <p><samp>also: <a href="https://github.com/Whning0513/MyPracticalTools">MyPracticalTools</a> · <a href="https://github.com/Whning0513/operation1m">operation1m</a></samp></p>
+      <p><samp>also: <a href="https://github.com/Whning0513/MyPracticalTools">MyPracticalTools</a> · <a href="https://github.com/Whning0513/operation1m">operation1m</a> (<a href="https://whning0513.github.io/operation1m/">live</a>)</samp></p>
     </td>
   </tr>
 </table>
