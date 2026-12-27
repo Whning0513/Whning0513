@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="whning. — Hengning Wang | ZJU '27, LLMs, RL &amp; AI Agents" src="assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Whning0513/Whning0513@main/assets/hero-dark.svg">
+  <img alt="whning. — Hengning Wang | ZJU '27, LLMs, RL &amp; AI Agents" src="https://cdn.jsdelivr.net/gh/Whning0513/Whning0513@main/assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
