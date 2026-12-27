@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188" role="img" aria-labelledby="title desc">
+  <title id="title">whning. — Hengning Wang</title>
+  <desc id="desc">ZJU '27 — LLM post-training, reinforcement learning, and agentic systems.</desc>
+  <defs>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      .cursor {
+        animation: blink 1.3s steps(1, end) infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { animation: none; opacity: 1; }
+      }
+    </style>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#3a3731"/>
+    </pattern>
+    <linearGradient id="dot-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95"/>
+    </linearGradient>
+    <mask id="dot-mask">
+      <rect x="0" y="0" width="880" height="188" fill="url(#dot-fade)"/>
+    </mask>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="187" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="880" height="188" fill="#131311"/>
+    <rect x="0" y="0" width="880" height="188" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="187" rx="8" fill="none" stroke="#2d2b27" stroke-width="1"/>
+
+  <!-- Top architectural breadcrumb -->
+  <text x="36" y="34" class="mono" font-size="11.5" fill="#8f8a80" letter-spacing="0.2">~/whning<tspan fill="#4e4a43">  /  </tspan>zju-27</text>
+  <text x="844" y="34" class="mono" font-size="11.5" fill="#8f8a80" text-anchor="end" letter-spacing="0.2">whning0513.github.io</text>
+
+  <!-- Primary wordmark and subtitle -->
+  <text x="36" y="84" class="sans" font-size="40" font-weight="700" fill="#edeae2" letter-spacing="-1.4">whning<tspan fill="#d47a61">.</tspan></text>
+  <text x="36" y="110" class="sans" font-size="14" font-weight="500" fill="#edeae2">Hengning Wang</text>
+  <text x="36" y="129" class="sans" font-size="13" font-weight="400" fill="#9a958b">LLM post-training, reinforcement learning &amp; agentic systems.</text>
+
+  <!-- Subtle right-hand terminal metadata column -->
+  <line x1="594" y1="62" x2="594" y2="126" stroke="#2d2b27" stroke-width="1"/>
+  <text x="614" y="75" class="mono" font-size="11.5" fill="#7d786f">focus</text>
+  <text x="678" y="75" class="mono" font-size="11.5" fill="#edeae2">llms · rl · agents</text>
+  <text x="614" y="98" class="mono" font-size="11.5" fill="#7d786f">base</text>
+  <text x="678" y="98" class="mono" font-size="11.5" fill="#edeae2">zhejiang university '27</text>
+  <text x="614" y="121" class="mono" font-size="11.5" fill="#7d786f">oss</text>
+  <text x="678" y="121" class="mono" font-size="11.5" fill="#edeae2">51 merged prs · 22 repos</text>
+
+  <!-- Bottom status line -->
+  <line x1="36" y1="148" x2="844" y2="148" stroke="#2d2b27" stroke-width="1"/>
+  <text x="36" y="169" class="mono" font-size="11.5" fill="#8f8a80"><tspan fill="#d47a61" font-weight="600">&gt;</tspan> 721 contributions in the past year<tspan class="cursor" dx="2" fill="#d47a61" font-weight="700">_</tspan></text>
+  <text x="844" y="169" class="mono" font-size="11.5" fill="#6b665e" text-anchor="end">rev. 2026-12</text>
+</svg>
