@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Whning0513/Whning0513@main/assets/hero-dark.svg">
-  <img alt="whning. — Hengning Wang | ZJU '27, LLMs, RL &amp; AI Agents" src="https://cdn.jsdelivr.net/gh/Whning0513/Whning0513@main/assets/hero-light.svg" width="100%">
-</picture>
+<h3 align="center">whning.</h3>
 
 <p align="center">
   <samp>
@@ -17,7 +14,7 @@
   <tr>
     <td width="42%" valign="top">
       <p><samp><b>01 / focus</b></samp></p>
-      <p>Undergraduate at Zhejiang University (Class of 2027), working on:</p>
+      <p>Hengning Wang — undergraduate at Zhejiang University (Class of 2027), working on:</p>
       <ul>
         <li><b>Post-training &amp; RL</b> — reinforcement learning for LLM training and evaluation.</li>
         <li><b>Agent systems</b> — tool use, function calling, execution environments, and benchmarks.</li>
