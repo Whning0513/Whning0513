@@ -38,11 +38,12 @@
   </tr>
 </table>
 
-<p><samp><b>03 / open source</b></samp> — 51 merged pull requests across 22 external repositories.</p>
+<p><samp><b>03 / open source</b></samp> — 52 merged pull requests across 23 external repositories.</p>
 
 | Repository | Merged work |
 | :--- | :--- |
 | **[pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning)** | [#22092](https://github.com/Lightning-AI/pytorch-lightning/pull/22092) Stage `AsyncCheckpointIO` tensor snapshots on CPU |
+| **[sentence-transformers](https://github.com/huggingface/sentence-transformers)** | [#4312](https://github.com/huggingface/sentence-transformers/pull/4312) Reduce `TranslationEvaluator` memory with blockwise `model.similarity` scoring |
 | **[pydantic-ai](https://github.com/pydantic/pydantic-ai)** | [#6155](https://github.com/pydantic/pydantic-ai/pull/6155) Keep Bedrock tool results non-empty for empty lists |
 | **[jupyterlab](https://github.com/jupyterlab/jupyterlab)** | [#19220](https://github.com/jupyterlab/jupyterlab/pull/19220) R operator shortcuts · [#19221](https://github.com/jupyterlab/jupyterlab/pull/19221) Copy &amp; [#19222](https://github.com/jupyterlab/jupyterlab/pull/19222) search in Markdown Viewer |
 | **[MaaFramework](https://github.com/MaaXYZ/MaaFramework)** | [#1421](https://github.com/MaaXYZ/MaaFramework/pull/1421) Batch OCR cache · [#1422](https://github.com/MaaXYZ/MaaFramework/pull/1422)/[#1423](https://github.com/MaaXYZ/MaaFramework/pull/1423) serialization · [#1425](https://github.com/MaaXYZ/MaaFramework/pull/1425) failure details · [#1502](https://github.com/MaaXYZ/MaaFramework/pull/1502) ROI clipping |
