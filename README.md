@@ -4,6 +4,7 @@
     <a href="https://whning0513.github.io/notes/index.html">notes</a> &nbsp;·&nbsp;
     <a href="https://whning0513.github.io/work.html">work</a> &nbsp;·&nbsp;
     <a href="https://github.com/Whning0513/open-source-contributions">oss</a> &nbsp;·&nbsp;
+    <a href="https://huggingface.co/whning0513">hf</a> &nbsp;·&nbsp;
     whning[at]zju.edu.cn
   </samp>
 </p>
